@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Birthday Surprise for Shini Mam</title>
+<meta name="claude:search" content="A birthday surprise greeting page for Shini Ma’am. Open a sealed envelope to reveal a candle-lit cake, a letter and gold confetti, in a luxury burgundy and champagne gold vintage invitation style.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="frame" id="start">
+  <svg class="orn" viewBox="0 0 260 60" aria-hidden="true"><use href="#vine"/></svg>
+  <h1>A Little Birthday Surprise…</h1>
+  <div class="env" id="env" aria-hidden="true">
+    <div class="back"></div><div class="card">For Shini Mam</div><div class="front"></div><div class="flap"></div><div class="seal">♡</div>
+  </div>
+  <button id="openBtn">Open Your Surprise ♡</button>
+</section>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <g id="vine">
+    <path d="M130 40C100 10 60 55 10 30M130 40c30-30 70 15 120-10"/>
+    <path d="M55 36q-4-18 14-20 2 17-14 20M205 36q4-18-14-20-2 17 14 20M92 30q-12 8-4 20 14-6 4-20M168 30q12 8 4 20-14-6-4-20"/>
+    <circle cx="130" cy="26" r="14"/><path d="M123 27a7 7 0 1 1 9 6M127 26a3.5 3.5 0 1 1 4 4"/>
+  </g>
+</svg>
+
+<main id="rest">
+  <section class="frame" id="party">
+    <h1>Happy Birthday, Shini Mam!</h1>
+    <svg class="cake" viewBox="0 0 300 260" role="img" aria-label="Birthday cake with lit candles">
+      <g fill="#D4AF74">
+        <rect x="99" y="52" width="6" height="38"/><rect x="147" y="42" width="6" height="48"/><rect x="195" y="52" width="6" height="38"/>
+      </g>
+      <g fill="#ffd37a">
+        <path class="flame" d="M102 50q-11-9 0-24 11 15 0 24"/><path class="flame" d="M150 40q-11-9 0-24 11 15 0 24"/><path class="flame" d="M198 50q-11-9 0-24 11 15 0 24"/>
+      </g>
+      <g stroke="#D4AF74" stroke-width="2">
+        <rect x="75" y="90" width="150" height="65" rx="6" fill="#6B1025"/>
+        <rect x="40" y="155" width="220" height="80" rx="6" fill="#7d1a32"/>
+        <ellipse cx="150" cy="238" rx="138" ry="12" fill="#4A0715"/>
+      </g>
+      <path fill="#FBF3E4" d="M75 96q0-6 6-6h138q6 0 6 6v10q-12 18-25 0-12 18-25 0-12 18-25 0-12 18-25 0-12 18-25 0-13 18-25 0zM40 161q0-6 6-6h208q6 0 6 6v10q-14 20-27 0-14 20-28 0-13 20-27 0-14 20-28 0-13 20-27 0-14 20-28 0-13 20-27 0-14 20-28 0z"/>
+      <path stroke="#D4AF74" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 17" d="M82 138h140M50 210h205"/>
+    </svg>
+    <div class="roses" aria-hidden="true"><div class="rose"></div><div class="rose"></div><div class="rose"></div></div>
+    <button data-to="wish">Read your letter ♡</button>
+  </section>
+
+  <section id="wish">
+    <svg class="orn" viewBox="0 0 260 60" aria-hidden="true"><use href="#vine"/></svg>
+    <article class="letter">
+      <p>Dear Shini Mam,</p>
+      <p>Some people make a place feel more welcoming simply through their presence, and you are one of those people.</p>
+      <p>Your friendly nature, lovely smile and positive attitude make you truly special. Even though we belong to different departments, your kindness and approachable personality have left a lovely impression.</p>
+      <p>May your special day bring you endless happiness, beautiful memories and countless reasons to smile.</p>
+      <p>Wishing you good health, success and all the happiness you deserve.</p>
+      <p>Happy Birthday once again, Mam!</p>
+      <p class="sign">With warm wishes ♡</p>
+    </article>
+    <button data-to="finale">One last surprise ♡</button>
+  </section>
+
+  <section class="frame" id="finale">
+    <h2 class="shine">Keep Smiling, Keep Shining!</h2>
+    <p class="wish">May this year be as warm and bright as your smile. Have a wonderful birthday, Mam.</p>
+    <svg class="orn" viewBox="0 0 260 60" aria-hidden="true"><use href="#vine"/></svg>
+    <button id="again">Shower the gold again</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
